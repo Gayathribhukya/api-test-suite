@@ -3,7 +3,7 @@
 Automated REST API test suite for the public JSONPlaceholder API, run locally,
 in Docker, and in CI with GitHub Actions.
 
-![API Tests](https://github.com/<your-username>/api-test-suite/actions/workflows/ci.yml/badge.svg)
+![API Tests](https://github.com/Gayathribhukya/api-test-suite/actions/workflows/ci.yml/badge.svg)
 
 ## Tech stack
 Java 17, Maven, TestNG, REST Assured, Docker, GitHub Actions
