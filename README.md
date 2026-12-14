@@ -11,6 +11,9 @@ Java 17, Maven, TestNG, REST Assured, Docker, GitHub Actions
 ## What is tested
 - Status code and response body validation (GET)
 - Resource creation (POST returns 201 and echoes data)
+- Resource update and deletion (PUT and DELETE return 200)
+- Query parameter filtering (`/posts?userId=1` returns 10 posts)
+- Response field validation on a second endpoint (`/users/1`)
 - Edge case: missing resource returns 404
 - Data-driven tests using TestNG `@DataProvider`
 
